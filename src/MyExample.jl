@@ -1,7 +1,7 @@
 module MyExample
 
 export greet_your_package_name
-include("functions.jl")
+include("greet_your_package_name.jl")
 
 end
 
